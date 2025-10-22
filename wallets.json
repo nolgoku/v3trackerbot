@@ -1,0 +1,17 @@
+{
+    "wallets": [
+        
+        {
+            "adresse": "FJLa7njDejsVczrGCyRVL98nj5xccgGVM2XTetU7ZwYQ",
+            "min_alert_sol": 400.0
+        },
+        {
+            "adresse": "8NDXNRCBmstywMRBzfHF3pgjtJaa1qTE7strNZUt2SKa",
+            "min_alert_sol": 420.0
+        },
+        {
+            "adresse": "65Zj7Rq2RQ9vkUgsGiRrSdhmXDAqy8w4oboLqFa2PWLX",
+            "min_alert_sol": 400.0
+        }
+    ]
+}
